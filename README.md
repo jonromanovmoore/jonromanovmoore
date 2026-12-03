@@ -16,6 +16,8 @@
 
 * [Jonathan R Moore's Clio Award Confirmation Letter](./JonathansRMooresPowerCard/ClioAwards/ClioAwardsAwardConfirmationLetterJonathanMoore.pdf)
 
+* [Windows 8 开发资源光盘 Windows 8 Development Source For Students Chinese](https://archive.org/details/Windows8DEV)
+
 * [Microsoft Employee Login](https://docs.microsoft.com/en-us/dynamics/s-e/howto)
 
 * [Build Lab for Microsoft Employees and Partners](https://betawiki.net/wiki/Build_lab)
