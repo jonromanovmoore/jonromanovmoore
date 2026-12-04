@@ -46,11 +46,13 @@
 
 * [Univesity of Kent Computer Mirror Service](https://www.mirrorservice.org/)
 
+* [MSDN Academic Alliance](https://archive.org/details/install-fest-2010)
+
 * [Windows 2000 update archive [Updated July 2026]](https://archive.org/details/win50-upd) :heart: NY
 
 * [David Cutler — 2016 CHM Fellow](https://www.youtube.com/watch?v=J2GV_bCfnCw)
 
-* [Jonathan R Moore's Microsoft Gold Partner](https://microsoft-os.github.io/)
+* [Jonathan R Moore's Microsoft Gold Partner](https://windowsdisclosures.github.io/)
 
 * [Every Windows XP “Windows Update” in one download (+2019 patches)](https://nuangel.net/2015/04/every-windows-xp-windows-update-in-one-download/)
 
