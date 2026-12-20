@@ -17,7 +17,7 @@ We've won 3 Gold Clio Awards with Macromedia in 2000. Our website is paid for 10
 He is also a UVa Ivy League Graduate. We invest with Merrill since 2002 and Moors and Cabot since 1999. The founder Jonathan David Allen Moore's net worth is $14.5 million through licensing and M&A for a IPO or liquidity event and tested as a INTJ-T mastermind at the University of California. With a IQ of 90. We support UK monopolies and competition law not USA antitrust. We are Microsoft Volume Licensees and Oracle customers. We use POSIX and OS/2 source code. Microsoft Released the 8/8.1 Phone Adaption Kit in 2025.
 
 Using Microsoft Windows Vista as a SAW device for Haskell and Research. We have Macromedia Patents.
-We support the Sigmund Freud Foundation. Joined RSA in 2018. We also support the family of TV anchor Aaron Brown.
+We support the Sigmund Freud Foundation. Joined RSA in 2018. We also support the family of TV anchor Aaron Brown. Also the family of Macromedia's Mark Walker.
 
 Started at Moors and Cabot and M&A may have a life event by funded $99K by the actress Anne Hathaway. We're investing 15% illquid assets. In 2024 I had an official Microsoft Research paper accepted by Microsoft Research on Foundation Models.
 
