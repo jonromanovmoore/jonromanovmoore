@@ -6,6 +6,8 @@
 <h2>Jonathan Romanov Moore FRSA </h2>
 <p>jonathanmoore@computer.org | jonathanmoore@sphinxlogic.onmicrosoft.com | https://sphinxlogic.visualstudio.com | Bristol, Va, USA <p></p>
 
+<p><a href="https://news.microsoft.com/source/2006/04/25/microsoft-spins-out-a-wallop/">Microsoft Spins Out a Wallop</a>
+
 <p>My Role Designation at Microsoft is Partner Employee</p>
 
 * [The Sphinx Logic Website A Microsoft Tenured Startup](http://www.sphinxlogic.net)
