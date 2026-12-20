@@ -8,7 +8,19 @@
 
 <p><a href="https://news.microsoft.com/source/2006/04/25/microsoft-spins-out-a-wallop/">Microsoft Spins Out a Wallop</a>
 
-<p>My Role Designation at Microsoft is Partner Employee</p>
+SETI and ZDNET from 1996-2002, Recruited by Harvard's David Cutler in 2000, Then Bill Gates for Web Services, Shipped Visual Style Controls and the Windows API and DirectX API. Code Packs for Microsoft. Use TOPS-20, Princeton's FreeDOS Repository, Windows 2.11 and 8.1 Adaption Kits, Project PRISM/MICA was given to me by Microsoft. As well as Digital Equipment Corporation Microfilm.  Which is proprietary to Microsoft and Sphinx Logic. 2003 Microsoft Windows docs case with ID, is unfinished due to Macromedia and Disney commitments. Handcrafted a complete Microsoft corporate internal build server on 11. We are former Microsoft Gold Partners with a Shared Source 2003 contract.
+
+We've won 3 Gold Clio Awards with Macromedia in 2000. Our website is paid for 10 years. We have a 2006 Microsoft Tender Offer. The founder is related to Nicholas Romanov the II and the famed Charles Darwin and the actress Anne Hathaway. 2010 MSDNAA and China's 2012 Student Source Competition.
+
+He is also a UVa Ivy League Graduate. We invest with Merrill Lynch since 2002 and Moors and Cabot since 1999. The founder Jonathan David Allen Moore's net worth is $14.4 million through licensing and M&A for a IPO or liquidity event and tested as a INTJ-T mastermind at the University of California. With a IQ of 90. We support UK monopolies and competition law not USA antitrust. We are Microsoft Volume Licensees and Oracle customers. We use POSIX and OS/2 source code.  Released 8 Source in 2025.
+
+Using Microsoft Windows Vista as a SAW device for Haskell and Research. We have Macromedia Patents.
+
+We support the Sigmund Freud Foundation. Joined RSA in 2018 and settled with IBM over Linux. We also support the family of TV anchor Aaron Brown and the family of Macromedia's Mark Walker. 
+
+Started at Moors and Cabot and have a $750 million net worth and M&A may have a life event like graduation for a liquidity event by Funded $99K by the actress Anne Hathaway. We're investing 15% illquid assets. 
+
+<--<p>My Role Designation at Microsoft is Partner Employee</p>
 
 * [The Sphinx Logic Website A Microsoft Tenured Startup](http://www.sphinxlogic.net)
 
@@ -162,7 +174,7 @@
 
 <p><a href="https://www.libraryireland.com/Pedigrees1/Moore1Ir.php">Moore No. 1 Family pedigree</a></p>
 
-<p><a href="https://www.youtube.com/watch?app=desktop&v=pQyLjLqFNWY">Jonathan David Allen (Windsor) Moore's Personality</a></p>
+<p><a href="https://www.youtube.com/watch?app=desktop&v=pQyLjLqFNWY">Jonathan David Allen (Windsor) Moore's Personality</a></p>-->
 
 ### Articles
 
@@ -312,7 +324,7 @@
 * [Experimenting with Spirituality: Analyzing The God Gene in a Nonmajors Laboratory Course](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2262126/)
 * [The Supreme Court pared down a controversial anti-hacking law](https://www.theverge.com/2021/6/5/22491859/supreme-court-van-buren-cfaa-hacking-law-scope-narrowed)
 
-<p>My family never voted for President Nixon, my family is from a high tax bracket. We own our home I lived on my own for 17 years. my great grandfather worked on the transcontinental railroad, my father is retired from the nations largest building materials company I'm a Moore, Hathaway, McCulley, Chapman, Bright and Little. My market portfolio has and will have of Microsoft, Sony, Nintendo, Square Enix, Apple, Amazon, Xerox, Intel, Tops, Unisys, and now a $30K nation wide mutual fund. For now. I'm not investing in social until there can be a social trading platform that is positive sum. Sigmund Freud supported stuttering children and their identity and so do I. I might support the Freud Foundation next year. I am supporting the University of California State Fullerton and a tested INTJ-T and UVa Wise in the Founders Society. I was ACM Vice President of the UVa Wise Chapter.</p>
+<--<p>My family never voted for President Nixon, my family is from a high tax bracket. We own our home I lived on my own for 17 years. my great grandfather worked on the transcontinental railroad, my father is retired from the nations largest building materials company I'm a Moore, Hathaway, McCulley, Chapman, Bright and Little. My market portfolio has and will have of Microsoft, Sony, Nintendo, Square Enix, Apple, Amazon, Xerox, Intel, Tops, Unisys, and now a $30K nation wide mutual fund. For now. I'm not investing in social until there can be a social trading platform that is positive sum. Sigmund Freud supported stuttering children and their identity and so do I. I might support the Freud Foundation next year. I am supporting the University of California State Fullerton and a tested INTJ-T and UVa Wise in the Founders Society. I was ACM Vice President of the UVa Wise Chapter.</p>
 
 <p>I graduated High School With a 2.7 GPA Preparatory school in the USA with a 4.0 GPA and am a UVa Alumni with a 3.2 GPA and Virginia scholar award. and Microsoft Alumni, working on Apple or Adobe Alumni. I am paying for my GitHub, Apple Music and Website. I'm direct decadents of the House Romanov $300 billion dollar dynasty and the famed Charles Darwin. I'll vote again when the USA can be partisan and make sense and doctors learn about postmodernism. There can be a free society if its just fair and faithful. I might need to be put on Prozac I have a Microsoft Tender offer worth $20 million and extended for 75 years. Looking to invest 15% of illiquid assets of my tender offer or about $3 million. I have letter's from President's Obama and Trump and Microsoft's Bill Gates and Steve Ballmer.</p>
 
@@ -346,7 +358,7 @@ Another one was the movie 'Havoc' was her handicam as I sold a Sony handicamp to
 
 <p>The present value calculation considers the cost of capital and the sum of discounted future cash flows in today’s dollars to produce an indicator of the license’s total value over time. Even when interest rates are low, you still have the opportunity cost of not using the funds for a different project, so you need to set a discount rate. Your finance department can help you determine the discount rate for your organization. Let’s use 10 percent for this example. Applying Microsoft Excel’s present value formula, the perpetually licensed product with discounted cash flows for the maintenance payments would have a present value of $7,735.</p>
 
-<p>In my next post, I’ll look at how to calculate the value of a term license.</p>
+<p>In my next post, I’ll look at how to calculate the value of a term license.</p>-->
 
 
 
