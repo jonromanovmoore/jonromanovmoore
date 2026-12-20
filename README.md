@@ -19,7 +19,7 @@ He is also a UVa Ivy League Graduate. We invest with Merrill since 2002 and Moor
 Using Microsoft Windows Vista as a SAW device for Haskell and Research. We have Macromedia Patents.
 We support the Sigmund Freud Foundation. Joined RSA in 2018. We also support the family of TV anchor Aaron Brown. Also the family of Macromedia's Mark Walker.
 
-Started at Moors and Cabot and M&A may have a life event by funded $99K by the actress Anne Hathaway. We're investing 15% illquid assets. In 2024 I had an official Microsoft Research paper accepted by Microsoft Research on Foundation Models. Currently we have a copy of the UK's Kent Mirror service and are working on GNUStep with a gaming platform (why because Apple won in court over IBM and I bought a 1958 Digital Corportaion Stock Certificate for Christmas in 2026) and a Microsoft Windows Relpica of a Internal Developer Workstation with the Beta Wiki. <a href="https://betawiki.net/wiki/Build_lab">Build Lab</a> 
+Started at Moors and Cabot and M&A may have a life event by funded $99K by the actress Anne Hathaway. We're investing 15% illquid assets. In 2024 I had an official Microsoft Research paper accepted by Microsoft Research on Foundation Models. Currently we have a copy of the UK's Kent Mirror service and are working on GNUStep with a gaming platform (why because Apple won in court over IBM and I bought a 1958 Digital Corportaion Stock Certificate for Christmas in 2026) and a Microsoft Windows Relpica of a Internal Developer Workstation with the Beta Wiki. <a href="https://betawiki.net/wiki/Build_lab">Build Lab</a> Me and Microsoft are in talks until 2034. 
 
 <p>My Role Designation at Microsoft is Partner Employee</p>
 
