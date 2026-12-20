@@ -20,7 +20,7 @@ We support the Sigmund Freud Foundation. Joined RSA in 2018 and settled with IBM
 
 Started at Moors and Cabot and have a $750 million net worth and M&A may have a life event like graduation for a liquidity event by Funded $99K by the actress Anne Hathaway. We're investing 15% illquid assets. 
 
-<--<p>My Role Designation at Microsoft is Partner Employee</p>
+<p>My Role Designation at Microsoft is Partner Employee</p>
 
 * [The Sphinx Logic Website A Microsoft Tenured Startup](http://www.sphinxlogic.net)
 
@@ -80,7 +80,7 @@ Started at Moors and Cabot and have a $750 million net worth and M&A may have a 
 
 * [Monopolies In The UK](https://www.studysmarter.co.uk/explanations/microeconomics/microeconomics-examples/monopolies-in-the-uk/)
   
-<p>Send $5 a component to the</p>
+<!--<p>Send $5 a component to the</p>
 
 <p>Source Code Compliance Team</p>
 <p>One Microsoft Way</p> 
