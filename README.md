@@ -8,10 +8,12 @@
 
 <p><a href="https://news.microsoft.com/source/2006/04/25/microsoft-spins-out-a-wallop/">Microsoft Spins Out a Wallop</a>
 
-<a href="https://www.patreon.com/cw/jonromanovmoore">Patreon</a>
-<a href="https://github.com/macromediausergroup">ETSU Macromedia User Group</a>
-<a href="https://github.com/sphinxlogic">Shpinx Logic</a>
-<a href="https://github.com/ableton-os">Ableton Tri-Cities User Group</a>
+<ul>
+<li><a href="https://www.patreon.com/cw/jonromanovmoore">Patreon</a></li>
+<li><a href="https://github.com/macromediausergroup">ETSU Macromedia User Group</a></li>
+<li><a href="https://github.com/sphinxlogic">Shpinx Logic</a></li>
+<li><a href="https://github.com/ableton-os">Ableton Tri-Cities User Group</a></li>
+</ul>
 
 Born in Johnson City, TN. Lived in Atlanta, Ga. On April 24th 1978. Went to Lollapalooza 96'. I used SETI and ZDNET from 1996-2002, Recruited by Harvard's David Cutler in 2000, Then Bill Gates for Web Services, Shipped Visual Style Controls and the Windows API and DirectX API. Code Packs for Microsoft. Use TOPS-20, Princeton's FreeDOS Repository, Windows 2.11 and 8.1 Adaption Kits, Project MICA/PRISM was given to me by Microsoft. As well as Digital Equipment Corporation Microfilm.  In 1999 me a two friends where going to move to Portland to work with Slackware Linux. But due to a bad LSD trip we didn't. I was supososed to be put on Viseril instead they talked about choas theroy. I licensed Apple QuickTime Source Code and NeXtStep Source Code in 2000.
 
