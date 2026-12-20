@@ -11,7 +11,7 @@
 <ul>
 <li><a href="https://www.patreon.com/cw/jonromanovmoore">Patreon</a></li>
 <li><a href="https://github.com/macromediausergroup">ETSU Macromedia User Group</a></li>
-<li><a href="https://github.com/sphinxlogic">Shpinx Logic</a></li>
+<li><a href="https://github.com/sphinxlogic">Sphinx Logic</a></li>
 <li><a href="https://github.com/ableton-os">Ableton Tri-Cities User Group</a></li>
 </ul>
 
