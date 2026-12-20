@@ -22,7 +22,7 @@ Started at Moors and Cabot and have a $750 million net worth and M&A may have a 
 
 <p>My Role Designation at Microsoft is Partner Employee</p>
 
-* [The Sphinx Logic Website A Microsoft Tenured Startup](http://www.sphinxlogic.net)
+<!--* [The Sphinx Logic Website A Microsoft Tenured Startup](http://www.sphinxlogic.net)
 
 * [Industry Internal Build Instructions](https://sphinxlogic.github.io/)
 
@@ -78,7 +78,7 @@ Started at Moors and Cabot and have a $750 million net worth and M&A may have a 
 
 * [TransferSize](https://www.transfersize.com/en)
 
-* [Monopolies In The UK](https://www.studysmarter.co.uk/explanations/microeconomics/microeconomics-examples/monopolies-in-the-uk/)
+* [Monopolies In The UK](https://www.studysmarter.co.uk/explanations/microeconomics/microeconomics-examples/monopolies-in-the-uk/)-->
   
 <!--<p>Send $5 a component to the</p>
 
@@ -176,7 +176,7 @@ Started at Moors and Cabot and have a $750 million net worth and M&A may have a 
 
 <p><a href="https://www.youtube.com/watch?app=desktop&v=pQyLjLqFNWY">Jonathan David Allen (Windsor) Moore's Personality</a></p>-->
 
-### Articles
+<!--### Articles
 
 * [Articles](https://microsoft-os.github.io/docs/building/articles.html)
 * [Awesome Repositories](https://github.com/pawelborkar/awesome-repos)
@@ -322,7 +322,7 @@ Started at Moors and Cabot and have a $750 million net worth and M&A may have a 
 * [Microsoft researchers win ImageNet computer vision challenge](https://blogs.microsoft.com/ai/microsoft-researchers-win-imagenet-computer-vision-challenge/)
 * [Deep Neural Networks for Indoor Localization Using WiFi Fingerprints](https://link.springer.com/chapter/10.1007/978-3-030-22885-9_21)
 * [Experimenting with Spirituality: Analyzing The God Gene in a Nonmajors Laboratory Course](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2262126/)
-* [The Supreme Court pared down a controversial anti-hacking law](https://www.theverge.com/2021/6/5/22491859/supreme-court-van-buren-cfaa-hacking-law-scope-narrowed)
+* [The Supreme Court pared down a controversial anti-hacking law](https://www.theverge.com/2021/6/5/22491859/supreme-court-van-buren-cfaa-hacking-law-scope-narrowed)-->
 
 <--<p>My family never voted for President Nixon, my family is from a high tax bracket. We own our home I lived on my own for 17 years. my great grandfather worked on the transcontinental railroad, my father is retired from the nations largest building materials company I'm a Moore, Hathaway, McCulley, Chapman, Bright and Little. My market portfolio has and will have of Microsoft, Sony, Nintendo, Square Enix, Apple, Amazon, Xerox, Intel, Tops, Unisys, and now a $30K nation wide mutual fund. For now. I'm not investing in social until there can be a social trading platform that is positive sum. Sigmund Freud supported stuttering children and their identity and so do I. I might support the Freud Foundation next year. I am supporting the University of California State Fullerton and a tested INTJ-T and UVa Wise in the Founders Society. I was ACM Vice President of the UVa Wise Chapter.</p>
 
