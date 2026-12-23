@@ -32,6 +32,21 @@ Started at Moors and Cabot and M&A may have a life event by funded $99K by the a
 
 In 2024 I had an official Microsoft Research paper accepted by Microsoft Research on Foundation Models. Currently we have a copy of the UK's Kent Mirror service and have a coportate FTP program called Filezilla and are working on GNUStep with a gaming platform (why because Apple won in court over IBM and I bought a 1958 Digital Corportation Stock Certificate for Christmas in 2026) and a Microsoft Windows Relpica of a Internal Developer Workstation with the Beta Wiki. In 2025 I nvested in Square Enix. <a href="https://betawiki.net/wiki/Build_lab">Build Lab</a>. In 2026 We worked on the Game <a href ="https://twilitrealm.dev/">Dusklight</a> as a Nintendo Shareholder for Students.  Me Sony and Microsoft are in talks until 2034. We work with the wiki Microsoft Windows Unreleased and are working on Windows 200. <a href="https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework">Microsoft .NET Framework Lifecycle</a> 
 
+Recent studies show that stable expression of the human telomerase catalytic subunit, hTERT, 
+alone can lead several types of normal human somatic cells to bypass replicative senescence and 
+become immortal. The molecular mechanisms by which telomerase immortalizes cells are not 
+fully understood, although a key function of telomerase is to maintain a critical length of 
+telomeres in order to preserve the stability and integrity of the genome. Here we report that 
+stable transfection of hTERT alone was sufficient to allow bovine capillary endothelial (BCE) 
+cells to bypass senescence and acquire immortality. 
+
+Surprisingly, telomere lengths in these stable transfectants were progressively shortened during an increasing number of population doublings (PDLs), despite high telomerase activity. The expression of the cyclin-dependent kinase inhibitors (CDKIs) p16INK4A and p21CIP1/WAF1 was concomitantly repressed, and the retinoblastoma protein (pRb) was maintained in a hyperphosphorylated state in the telomerase
+expressing cells. Re-expression of p16INK4A in these cells by either treatment with a 
+demethylating agent or by adenovirus-mediated expression reinduced a senescence-like 
+phenotype, suggesting that the inactivation of p16INK4A was due to DNA methylation and was 
+crucial for the immortalization process. In agreement with this finding, the expression levels of 
+the prototypic DNA methyltransferase DNMT1 were elevated in the hTERT-positive cells
+
 <h2>My Anne Hathaway Actress <a href="https://genepartner.com/">HLA System DNA Match</a> Interpetaion of Her Movies</h2>
 
 My Uncle Glenn Moore Jr. Was a radio personality in the 60's and so was her grandfather. I've done research on all of her leading men and boyfriends not one was her soulmate I am and my first investment was in 1999 at Moors and Cabot. I first met Anne Hathaway in 2009 on MySpace if her MySpace is still there so am I. In 2024 I she gave me her Chicago office phone number from a official verified twitter or X account. I tested as Anne Hathaway the Actress DNA match in 2018 from National Genographic 2.0. Me and the actress both have asian haplogroups according to Family Tree DNA. My mother was on the board of the YWCA who named my blanket gigi after a Audrey Hepburn film in 1983. I worked for Macromedia and my first investment was at Moors and Cabot in 1999 for Disney and Macromedia, I was valedictorian of my preparatory college class in 2000 as she played a valedictorian on TV. 
