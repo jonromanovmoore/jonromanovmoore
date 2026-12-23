@@ -42,7 +42,20 @@ expressing cells. Re-expression of p16INK4A in these cells by either treatment w
 demethylating agent or by adenovirus-mediated expression reinduced a senescence-like 
 phenotype, suggesting that the inactivation of p16INK4A was due to DNA methylation and was 
 crucial for the immortalization process. In agreement with this finding, the expression levels of 
-the prototypic DNA methyltransferase DNMT1 were elevated in the hTERT-positive cells
+the prototypic DNA methyltransferase DNMT1 were elevated in the hTERT-positive cells.
+
+In order to understand strategies to reduce oxidative stress and aging, it is first important to
+briefly explain reasons for oxidative stress formation. Oxidative damage is a result of the in
+trinsic and extrinsic ROS formation factors. The most important endogenous sources of oxi
+dants are mitochondrial electron transport chain and nitric oxide synthase reaction, and the
+non-mitochondrial soruces: Fenton reaction, reactions involving cytochromes P450 in micro
+somes, peroxisomal beta - oxidation and respiratory burst of phagocytic cells [6]. Free radi
+cal reactions have been implicated also as the consequence of exposure to many
+environmental pollutants, e.g. cigarette smoke, alcohol, ionizing and UV radiations, pesti
+cides, ozone, etc. Oxidative stress is the direct consequence of an increased generation of
+free radicals and/or reduced physiological activity of antioxidant defenses against free radi
+cals. The degree of oxidative stress is proportional to the concentration of free radicals,
+which depends on their formation and quenching.
 
 <h2>My Anne Hathaway Actress <a href="https://genepartner.com/">HLA System DNA Match</a> Interpetaion of Her Movies</h2>
 
