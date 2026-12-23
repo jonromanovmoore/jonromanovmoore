@@ -32,30 +32,6 @@ Started at Moors and Cabot and M&A may have a life event by funded $99K by the a
 
 In 2024 I had an official Microsoft Research paper accepted by Microsoft Research on Foundation Models. Currently we have a copy of the UK's Kent Mirror service and have a coportate FTP program called Filezilla and are working on GNUStep with a gaming platform (why because Apple won in court over IBM and I bought a 1958 Digital Corportation Stock Certificate for Christmas in 2026) and a Microsoft Windows Relpica of a Internal Developer Workstation with the Beta Wiki. In 2025 I nvested in Square Enix. <a href="https://betawiki.net/wiki/Build_lab">Build Lab</a>. In 2026 We worked on the Game <a href ="https://twilitrealm.dev/">Dusklight</a> as a Nintendo Shareholder for Students.  Me Sony and Microsoft are in talks until 2034. We work with the wiki Microsoft Windows Unreleased and are working on Windows 200. <a href="https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework">Microsoft .NET Framework Lifecycle</a> 
 
-Recent studies in the The FASEB Journal show that stable expression of the human telomerase catalytic subunit, hTERT, alone can lead several types of normal human somatic cells to bypass replicative senescence and become immortal. The molecular mechanisms by which telomerase immortalizes cells are not fully understood, although a key function of telomerase is to maintain a critical length of 
-telomeres in order to preserve the stability and integrity of the genome. Here we report that 
-stable transfection of hTERT alone was sufficient to allow bovine capillary endothelial (BCE) 
-cells to bypass senescence and acquire immortality. 
-
-Surprisingly, telomere lengths in these stable transfectants were progressively shortened during an increasing number of population doublings (PDLs), despite high telomerase activity. The expression of the cyclin-dependent kinase inhibitors (CDKIs) p16INK4A and p21CIP1/WAF1 was concomitantly repressed, and the retinoblastoma protein (pRb) was maintained in a hyperphosphorylated state in the telomerase
-expressing cells. Re-expression of p16INK4A in these cells by either treatment with a 
-demethylating agent or by adenovirus-mediated expression reinduced a senescence-like 
-phenotype, suggesting that the inactivation of p16INK4A was due to DNA methylation and was 
-crucial for the immortalization process. In agreement with this finding, the expression levels of 
-the prototypic DNA methyltransferase DNMT1 were elevated in the hTERT-positive cells.
-
-In order to understand strategies to reduce oxidative stress and aging, it is first important to
-briefly explain reasons for oxidative stress formation. Oxidative damage is a result of the in
-trinsic and extrinsic ROS formation factors. The most important endogenous sources of oxi
-dants are mitochondrial electron transport chain and nitric oxide synthase reaction, and the
-non-mitochondrial soruces: Fenton reaction, reactions involving cytochromes P450 in micro
-somes, peroxisomal beta - oxidation and respiratory burst of phagocytic cells [6]. Free radi
-cal reactions have been implicated also as the consequence of exposure to many
-environmental pollutants, e.g. cigarette smoke, alcohol, ionizing and UV radiations, pesti
-cides, ozone, etc. Oxidative stress is the direct consequence of an increased generation of
-free radicals and/or reduced physiological activity of antioxidant defenses against free radi
-cals. The degree of oxidative stress is proportional to the concentration of free radicals,
-which depends on their formation and quenching.
 
 <h2>My Anne Hathaway Actress <a href="https://genepartner.com/">HLA System DNA Match</a> Interpetaion of Her Movies</h2>
 
