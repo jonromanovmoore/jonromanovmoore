@@ -47,11 +47,11 @@ Another one was the iguana scene and the mental ward scenes in the movie the Hus
 
 I watched Anne Hathaway's 'Armageddon Time' and it reminded me of the time I stole a graphics card in school.
 
-I recently watched Mother Mary and I'm tired of the British monarchy calling Moore's black the women poping pills and rolling over in her bed all I needed to see for now. I still can't find a baby ruth candy bar in town since 2012 annie in Mothers Mary she's trying to make amends for her high up time against a straight A student And Annie I'm hiring the art depot to put t ogether my terminator arm Linda Hamilton and Anne Hathaway you 2027 Bionic Women 
+I recently watched Mother Mary and I'm tired of the British monarchy calling Moore's black the women poping pills and rolling over in her bed all I needed to see for now. The halo is just another way for Dr's in the 1800's to say Saints, Scholars and Schizophincs and Moors are traditonaly black. I still can't find a baby ruth candy bar in town since 2012 annie in Mothers Mary she's trying to make amends for her high up time against a straight A student And Annie I'm hiring the art depot to put t ogether my terminator arm Linda Hamilton and Anne Hathaway you 2027 Bionic Women. 
 
 I watched the End of Oak St. which reminded me on me acting like a T-Rex in Kindergarten At Sullins Academy and bulling Paul Ojasan and being very dominant in my Redstone Neighborhood as a child. McGregor's character reminded of my old college friend Justin Bongaurd the pizza delivery boy. I turned Bonguard into the authorities a long time ago. for making my college career a joke with OPHcrack. 
 
-I watched Mother Mary and the halo is just another way for dr's in the 1800's to say Saints, Scholars and Schizophics and Moors are traditonaly black. 
+
 
 Please stop making me out as a Microsoft girl and the Sullins dinosaur that terrorized kindergarten in 1984 Paul Ojan I was the T-rex Always was sex lies and video tape. Ms Hathaway read personality law (not INTJ or Mensa just what it takes to become a celebrity awards or the media) and call it always was public opinion maxwell house you College homecoming King 
 
