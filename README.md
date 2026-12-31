@@ -3,7 +3,7 @@
 
 <!--<img src="./images/CIA.jpg">-->
   
-<h2>Jonathan Romanov Moore FRSA </h2>
+<h2>Jonathan Romanov Moore FRSA</h2>
 <p>jonathanmoore@computer.org | jonathanmoore@sphinxlogic.onmicrosoft.com | https://sphinxlogic.visualstudio.com | Bristol, Va, USA <p></p>
 
 <p><a href="https://news.microsoft.com/source/2006/04/25/microsoft-spins-out-a-wallop/">Microsoft Spins Out a Wallop</a>
@@ -16,6 +16,7 @@
 <li><a href="https://github.com/sphinxlogic">Sphinx Logic</a></li>
 <li><a href="https://github.com/ableton-os">Ableton Tri-Cities User Group</a></li>
 <li><a href ="https://arxiv.org/abs/1308.4526">Godel's Incommpleteness therom is 'Godlike' not complete.</a></li>
+<li><a href ="https://www.cambridge.org/core/books/neurology-and-religion/FE245A58770B5986B10B86F6B39EB746">Neurology and Religion</a></li>
 </ul>
 
 Born to a YWCA Board Memeber and Builders First Source Credit Manager in Johnson City, TN. My Mother and Father were both Irish a Chapman and a Moore I have 12 hereditary titles in my family and I have a lisp or stutter like Moses and according to the family of Yewah and new biblical writings by the Vatican's J.C. De. Moor. The New Kingdom is in Eygpt and Moses is the one true God. The Jews only had wealth and I tested as a INTJ-T mastermind at the University of California. A INTJ is top 1% of the global population. We turn theory into fact. On Reddit and <a href="https://en.wikipedia.org/wiki/Stuttering">Wikipedia stuttering</a> is found in about 1% of the general population. Ecclesiates is getting old. I never bought the the <a href="https://www.bbc.com/future/article/20150508-what-happens-after-we-die">album 'Out of Time' by R.E.M.</a> Still after clinical death the body is teaming with life. My first R.E.M. album was 'Automatic for the People'. My first PC game was <a href="https://www.youtube.com/watch?v=E9ZtXtFXE84">Myst</a>. Lived in Atlanta, Ga. On April 24th 1978. Builders First Source is the largest home builder in the nation and helped build Morrel Music in Bristol, TN. FRSA is my royal title and acedemic honor as of 2018. Went to Lollapalooza 96'. I used SETI and ZDNET from 1996-2002, Recruited by Harvard's David Cutler in 2000, Then Bill Gates for Web Services, Used and built and committed to the Shared Source Common Language Infrastructure 1.0 which was for FreeBSD and Windows XP in 2002. We were on a good path until my family moved to Virginia. My mentor was the ETSU Computer Science Admin in Johnson City TN, for a duration of 3 years. His nickname was Primus. I renewed until 2009 and retired to the mailing list. Which I check weekly. We're in to Node.js now and on Freenode irc.freenode.net#primus I used MSN Messenger and AOL Instant Messenger on Windows and Mac and Trillion in college. I've been at Adobe on Freenode ever since.
